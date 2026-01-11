@@ -1,4 +1,4 @@
-package com.example.library.Security;
+package com.example.libraryManagementApi.Security;
 
 
 import org.springframework.boot.autoconfigure.security.SecurityProperties.User;
@@ -12,7 +12,7 @@ import org.springframework.security.crypto.password.PasswordEncoder;
 import org.springframework.security.web.SecurityFilterChain;
 import org.springframework.security.web.authentication.UsernamePasswordAuthenticationFilter;
 
-import com.example.library.utils.JwtFilter;
+import com.example.libraryManagementApi.utils.JwtFilter;
 
 
 

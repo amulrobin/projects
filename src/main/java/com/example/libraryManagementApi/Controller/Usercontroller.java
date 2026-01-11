@@ -1,19 +1,16 @@
-package com.example.library.Controller;
+package com.example.libraryManagementApi.Controller;
 
 import org.springframework.web.bind.annotation.RestController;
 
-import com.example.library.Database.Userrepo;
-import com.example.library.Model.Athuuser;
-import com.example.library.Service.Userservice;
-import com.example.library.utils.JwtUtil;
+import com.example.libraryManagementApi.Database.Userrepo;
+import com.example.libraryManagementApi.Model.Athuuser;
+import com.example.libraryManagementApi.Service.Userservice;
+import com.example.libraryManagementApi.utils.JwtUtil;
 
 import lombok.RequiredArgsConstructor;
 
 import java.util.Map;
 
-import org.springframework.beans.factory.annotation.Autowired;
-import org.springframework.boot.autoconfigure.security.SecurityProperties.User;
-import org.springframework.boot.autoconfigure.security.oauth2.resource.OAuth2ResourceServerProperties.Jwt;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
 import org.springframework.security.crypto.password.PasswordEncoder;

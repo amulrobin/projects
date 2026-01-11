@@ -1,4 +1,4 @@
-package com.example.library.Model;
+package com.example.libraryManagementApi.Model;
 
 import java.time.LocalDate;
 

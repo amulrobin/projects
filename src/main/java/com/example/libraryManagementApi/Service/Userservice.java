@@ -1,10 +1,10 @@
-package com.example.library.Service;
+package com.example.libraryManagementApi.Service;
 
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;
 
-import com.example.library.Database.Userrepo;
-import com.example.library.Model.Athuuser;
+import com.example.libraryManagementApi.Database.Userrepo;
+import com.example.libraryManagementApi.Model.Athuuser;
 @Service
 public class Userservice {
     @Autowired

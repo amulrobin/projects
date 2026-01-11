@@ -1,4 +1,4 @@
-package com.example.library.Service;
+package com.example.libraryManagementApi.Service;
 
 import java.time.LocalDate;
 import java.util.List;
@@ -6,13 +6,12 @@ import java.util.List;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;
 
-import com.example.library.Database.Bookborrowsrepo;
-import com.example.library.Database.Bookrepo;
-import com.example.library.Database.Memberrepo;
-
-import com.example.library.Model.Bookborrows;
-import com.example.library.Model.Books;
-import com.example.library.Model.Member;
+import com.example.libraryManagementApi.Database.Bookborrowsrepo;
+import com.example.libraryManagementApi.Database.Bookrepo;
+import com.example.libraryManagementApi.Database.Memberrepo;
+import com.example.libraryManagementApi.Model.Bookborrows;
+import com.example.libraryManagementApi.Model.Books;
+import com.example.libraryManagementApi.Model.Member;
 @Service
 public class Libraservice {
     @Autowired

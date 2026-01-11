@@ -1,10 +1,10 @@
-package com.example.library.Database;
+package com.example.libraryManagementApi.Database;
 
 import java.util.Optional;
 
 import org.springframework.data.jpa.repository.JpaRepository;
 
-import com.example.library.Model.Athuuser;
+import com.example.libraryManagementApi.Model.Athuuser;
 
 
 public interface Userrepo extends JpaRepository<Athuuser, Long> {

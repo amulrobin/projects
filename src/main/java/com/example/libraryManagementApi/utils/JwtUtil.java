@@ -1,4 +1,4 @@
-package com.example.library.utils;
+package com.example.libraryManagementApi.utils;
 
 import java.nio.charset.StandardCharsets;
 import java.security.Key;
