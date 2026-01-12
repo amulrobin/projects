@@ -14,7 +14,7 @@ This repository contains a sample **Spring Boot project** with controller logic 
 ---
 
 ## 📦 Requirements
-- Java 17+ (or your project’s version)
+- Java 25 (or your project’s version)
 - Maven 3.8+ (or use the included Maven wrapper)
 
 ---
